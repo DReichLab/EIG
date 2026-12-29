@@ -358,7 +358,8 @@ void freesnps(SNP ***psnpmarkers, int numsnps)
 int
 getsizex (char *fname)
 {
-  char line[MAXSTR + 1], c;
+  char line[MAXSTR + 1];
+  int c;
   char *spt[MAXFF], *sx;
   int nsplit, num = 0;
   int skipit;
