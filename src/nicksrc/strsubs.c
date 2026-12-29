@@ -2057,7 +2057,7 @@ strnotchar (char *s, char c)
 char
 readtonl (FILE * fff)
 {
-  char c;
+  int c;
 
   for (;;) {
     c = fgetc (fff);
